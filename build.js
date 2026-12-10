@@ -6,7 +6,7 @@ const runAudit = require("./audit.js");
 
 const root = __dirname;
 const output = path.join(root, "dist");
-const staticFiles = ["index.html", "styles.css", "catalog.js", "app.js"];
+const staticFiles = ["index.html", "styles.css", "catalog.js", "script.js"];
 
 function copyDirectory(source, destination) {
   fs.mkdirSync(destination, { recursive: true });

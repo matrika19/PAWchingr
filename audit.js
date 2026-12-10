@@ -42,10 +42,10 @@ function runAudit() {
 
   requiredPets.forEach(pet => assert.ok(foundPets.has(pet), `Catalog is missing products for ${pet}.`));
   const html = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
-  ["styles.css", "catalog.js", "app.js"].forEach(reference => {
+  ["styles.css", "catalog.js", "script.js"].forEach(reference => {
     assert.ok(html.includes(reference), `index.html does not load ${reference}.`);
   });
-  assert.ok(html.indexOf("catalog.js") < html.indexOf("app.js"), "catalog.js must load before app.js.");
+  assert.ok(html.indexOf("catalog.js") < html.indexOf("script.js"), "catalog.js must load before script.js.");
   assert.ok(html.includes("photos/14540077/pexels-photo-14540077.jpeg"), "The hero must use a real dog photograph.");
   assert.ok(html.includes("images.unsplash.com/photo-1552053831-71594a27632d"), "The hero must have a real-photo fallback.");
   ["#home", "#shop", "#pets", "#care", "#about", "#contactForm"].forEach(reference => {
