@@ -1,0 +1,14 @@
+{
+  "name": "pawmart-static-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "audit": "node audit.js",
+    "build": "node build.js",
+    "start": "node server.js",
+    "start:production": "node server.js --production"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
